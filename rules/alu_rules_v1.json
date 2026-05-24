@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "width": 8,
+  "operations": {
+    "ADD8": {
+      "kind": "ADD",
+      "tag": "ADD8"
+    },
+    "SUB8": {
+      "kind": "SUB",
+      "tag": "SUB8"
+    },
+    "XOR8": {
+      "kind": "XOR",
+      "tag": "XOR8"
+    },
+    "AND8": {
+      "kind": "AND",
+      "tag": "AND8"
+    },
+    "OR8": {
+      "kind": "OR",
+      "tag": "OR8"
+    },
+    "NOT8": {
+      "kind": "NOT",
+      "tag": "NOT8"
+    }
+  }
+}
